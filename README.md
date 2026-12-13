@@ -10,7 +10,7 @@
 
 - سازنده / Made by: **Avid Kiya** — [@avidkiya](https://instagram.com/avidkiya)
 - پشتیبانی / Support: [Instagram](https://instagram.com/avidkiya) · [Telegram](https://t.me/avidkiya) · [X](https://x.com/avidkiya) · [GitHub](https://github.com/avidkiya)
-- نسخه / Version: **4.2.0** · مجوز / License: [MIT](LICENSE)
+- نسخه / Version: **4.4.2** · مجوز / License: [MIT](LICENSE)
 - پیش‌نمایش UI / UI preview: [`docs/preview.html`](docs/preview.html) را در مرورگر باز کنید (Dark و Light).
 
 ---
@@ -65,8 +65,10 @@
 2. در Chrome به آدرس `chrome://extensions` بروید (در Edge: `edge://extensions`).
 3. گزینهٔ **Developer mode** را از گوشهٔ بالا-راست فعال کنید.
 4. روی **Load unpacked** کلیک کنید و پوشهٔ پروژه (پوشه‌ای که `manifest.json` در آن است) را انتخاب کنید.
-5. روی آیکن **IG Unfollow - AvidKiya** در نوار ابزار کلیک کنید تا داشبورد در یک تب مستقل باز شود.
-6. قبل از اسکن، در همان مرورگر وارد [instagram.com](https://www.instagram.com/) شوید.
+5. در همان پروفایل Chrome/Edge وارد [instagram.com](https://www.instagram.com/) شوید و مطمئن شوید حساب درست فعال است.
+6. روی آیکن **IG TOOLs - AvidKiya** در نوار ابزار کلیک کنید؛ داشبورد افزونه در تب داخلی `chrome-extension://` باز می‌شود و از نشست همان مرورگر استفاده می‌کند.
+7. **شروع اسکن** را بزنید: افزونه فهرست Following و Followers را از اینستاگرام می‌خواند و فقط حساب‌هایی را که شما دنبال می‌کنید اما شما را دنبال نمی‌کنند، در فهرست Non-followers می‌گذارد. حساب‌های فالوور متقابل در فهرست آنفالو قرار نمی‌گیرند.
+8. پیش از آنفالو، افراد انتخاب‌شده دوباره با آخرین اسکن کامل اعتبارسنجی می‌شوند؛ انتخاب‌های قدیمی یا افراد «Never Unfollow» از صف حذف می‌شوند. تأیید نهایی همچنان لازم است.
 
 > برای تست زبان انگلیسی: از منوی بالای صفحه یا تب Settings زبان را روی English بگذارید؛ جهت صفحه به‌صورت خودکار LTR می‌شود.
 
