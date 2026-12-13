@@ -617,8 +617,12 @@ function wireSmartSelect() {
 function eligibleSelection() {
   const never = state.protected.never;
   const all = [...state.selection.values()];
-  const excluded = all.filter((u) => never[String(u.id)]);
-  const eligible = all.filter((u) => !never[String(u.id)]);
+  // Fail closed: a queued account must still be in the latest completed
+  // non-follower scan. This prevents stale selections (including accounts
+  // that followed back since the selection was made) from being unfollowed.
+  const currentNonFollowers = new Set((state.scan?.nonFollowers || []).map((u) => String(u.id)));
+  const eligible = all.filter((u) => !never[String(u.id)] && currentNonFollowers.has(String(u.id)));
+  const excluded = all.filter((u) => never[String(u.id)] || !currentNonFollowers.has(String(u.id)));
   return { eligible, excluded };
 }
 

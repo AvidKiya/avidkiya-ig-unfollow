@@ -3,6 +3,12 @@
 All notable changes to **IG TOOLs - AvidKiya** are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/), versions follow [SemVer](https://semver.org/).
 
+## [4.4.2] - 2026-12-13
+
+### Fixed — prevent stale or follower selections from entering the unfollow queue
+- Before the confirmation flow creates an unfollow queue, every selected account is checked against the latest completed non-follower scan and the Never Unfollow list. Accounts absent from that scan (including stale selections) are excluded.
+- The confirmation modal's excluded count includes protected and no-longer-eligible selections.
+
 ## [4.4.1] - 2026-07-24
 
 ### Fixed — resilient own-profile lookup (kills the `(empty-profile)` error)
