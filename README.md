@@ -10,8 +10,7 @@
 
 - سازنده / Made by: **Avid Kiya** — [@avidkiya](https://instagram.com/avidkiya)
 - پشتیبانی / Support: [Instagram](https://instagram.com/avidkiya) · [Telegram](https://t.me/avidkiya) · [X](https://x.com/avidkiya) · [GitHub](https://github.com/avidkiya)
-- نسخه / Version: **4.4.2** · مجوز / License: [MIT](LICENSE)
-- پیش‌نمایش UI / UI preview: [`docs/preview.html`](docs/preview.html) را در مرورگر باز کنید (Dark و Light).
+- نسخه / Version: **4.4.3** · مجوز / License: [MIT](LICENSE)
 
 ---
 
@@ -96,7 +95,6 @@ dashboard.html/.js     # رابط اصلی (تک‌صفحه‌ای، ES Modules)
 style.css              # Design system — Dark #171717/#21F1A8 · Light #F0EDE4/#004741
 lib/                   # config, instagram-api, storage, queue, i18n, export, theme
 assets/                # fonts (Vazirmatn محلی)، icons، logo
-docs/preview.html      # پیش‌نمایش استاتیک Dark/Light
 README.md · CHANGELOG.md · LICENSE
 ```
 

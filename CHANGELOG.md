@@ -3,6 +3,12 @@
 All notable changes to **IG TOOLs - AvidKiya** are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/), versions follow [SemVer](https://semver.org/).
 
+## [4.4.3] - 2026-12-13
+
+### Fixed — continue profile endpoint fallback after a 403
+- A rejection from one profile endpoint no longer stops the remaining supported profile lookups from being tried. If all endpoints reject the session, the scan still stops with an auth error rather than proceeding with incomplete identity data.
+- Updated the 403 guidance: it can indicate a stale login or a temporary Instagram endpoint restriction, not necessarily an expired session.
+
 ## [4.4.2] - 2026-12-13
 
 ### Fixed — prevent stale or follower selections from entering the unfollow queue
